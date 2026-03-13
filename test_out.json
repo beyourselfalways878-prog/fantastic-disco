@@ -1,0 +1,26 @@
+{
+  "imei": "359132011234562",
+  "valid": true,
+  "blacklist_status": "Clean",
+  "device": {
+    "brand": "Unknown Device",
+    "model": "Device (TAC: 35913201)",
+    "specs": {
+      "ram": "CWD: C:\\Users\\PC\\Music\\Indian IMEI_MNP Checker TAC:22524 IMEI:0",
+      "storage": "Unknown"
+    },
+    "compatible_networks": [
+      "airtel",
+      "jio",
+      "vi",
+      "bsnl"
+    ],
+    "tac": "35913201"
+  },
+  "compatibility": {
+    "airtel": true,
+    "jio": true,
+    "vi": true,
+    "bsnl": true
+  }
+}
